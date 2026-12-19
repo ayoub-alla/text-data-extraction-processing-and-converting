@@ -1,0 +1,480 @@
+page,type,value
+1,year,2022
+1,year,2027
+1,year,2023
+2,year,2022
+2,year,2027
+2,year,2022
+2,year,2027
+2,year,2022
+2,year,2027
+2,year,2022
+2,year,2027
+3,year,2022
+3,year,2008
+4,year,2022
+4,year,2021
+4,year,2021
+6,year,2022
+6,year,2022
+6,year,2027
+7,year,2022
+7,year,2027
+10,year,2022
+10,year,2022
+10,year,2027
+10,amount,"47,2 Mds"
+10,amount,"12,6 Mds"
+11,year,2022
+11,year,2027
+11,year,2022
+11,year,2027
+19,amount,300 MDH
+20,year,2022
+20,year,2027
+22,year,2022
+22,year,2025
+22,year,2027
+22,year,2025
+22,year,2026
+22,year,2027
+22,year,2023
+22,year,2024
+22,year,2025
+22,year,2026
+22,year,2027
+22,year,2022
+22,year,2022
+22,amount,60 MDH
+22,amount,70 MDH
+22,amount,51 MDH
+22,amount,"1 209,81 MDH"
+22,amount,"639,81 MDH"
+22,amount,"99,4 MDH"
+23,year,2022
+23,year,2025
+23,year,2026
+23,year,2027
+23,year,2023
+23,year,2024
+23,year,2025
+23,year,2026
+23,year,2027
+23,year,2022
+23,year,2022
+23,amount,32 MDH
+23,amount,32 MDH
+23,amount,32 MDH
+23,amount,"400,2 MDH"
+23,amount,"232,5 MDH"
+23,amount,"62,2 MDH"
+24,year,2022
+24,year,2023
+24,year,2024
+24,year,2025
+24,year,2023
+24,year,2024
+24,year,2025
+24,year,2026
+24,year,2027
+24,amount,15 MDH
+24,amount,15 MDH
+24,amount,15 MDH
+24,amount,325 MDH
+25,year,2022
+25,year,2023
+25,year,2024
+25,year,2025
+25,year,2023
+25,year,2024
+25,year,2025
+25,year,2026
+25,year,2027
+25,year,2022
+25,year,2022
+25,amount,941 MDH
+25,amount,141 MDH
+25,amount,90 MDH
+26,year,2022
+26,year,2023
+26,year,2024
+26,year,2025
+26,year,2023
+26,year,2024
+26,year,2025
+26,year,2026
+26,year,2027
+26,year,2022
+26,year,2022
+26,amount,263 Dh
+26,amount,63 MDH
+26,amount,30 MDH
+27,year,2022
+27,year,2023
+27,year,2024
+27,year,2025
+27,year,2023
+27,year,2024
+27,year,2025
+27,year,2026
+27,year,2027
+27,year,2022
+27,year,2022
+27,amount,20 MDH
+27,amount,20 MDH
+27,amount,20 MDH
+27,amount,520 MDH
+27,amount,120 MDH
+27,amount,62 MDH
+28,year,2022
+28,year,2023
+28,year,2024
+28,year,2025
+28,year,2023
+28,year,2024
+28,year,2025
+29,year,2022
+29,year,2023
+29,year,2024
+29,year,2025
+29,year,2023
+29,year,2024
+29,year,2025
+29,year,2022
+29,year,2022
+29,amount,"3 336,5 MDh"
+29,amount,318 MDH
+29,amount,2022 159 MDH
+30,year,2022
+30,year,2023
+30,year,2024
+30,year,2025
+30,year,2023
+30,year,2024
+30,year,2025
+30,year,2026
+30,year,2027
+31,year,2022
+31,year,2023
+31,year,2024
+31,year,2025
+31,year,2023
+31,year,2024
+31,year,2025
+31,year,2026
+31,year,2027
+31,amount,50 MDH
+32,year,2022
+32,year,2023
+32,year,2024
+32,year,2025
+32,year,2023
+32,year,2024
+32,year,2025
+33,year,2022
+33,year,2023
+33,year,2024
+33,year,2025
+34,year,2022
+34,year,2023
+34,amount,39 MDH
+35,year,2022
+35,year,2023
+35,year,2024
+35,year,2025
+35,year,2023
+35,year,2024
+35,year,2025
+35,year,2026
+35,year,2027
+36,year,2022
+36,year,2023
+36,year,2024
+36,year,2025
+36,amount,460 MDH
+37,year,2022
+37,year,2027
+37,year,2023
+37,year,2024
+37,year,2025
+37,amount,1 067 MDH
+38,year,2022
+38,year,2023
+38,year,2024
+38,year,2025
+38,year,2022
+38,year,2022
+38,amount,1 209 MDH
+38,amount,"6,8 MDH"
+38,amount,12 MDH
+38,amount,"6,8 MDH"
+40,year,2022
+40,year,2023
+40,year,2024
+40,year,2025
+40,year,2023
+40,year,2024
+40,year,2025
+40,year,2026
+40,amount,11 Mds
+40,amount,"2,5 Mds"
+41,year,2022
+41,year,2023
+41,year,2024
+41,year,2025
+41,year,2023
+41,year,2024
+41,year,2025
+41,year,2026
+41,year,2027
+41,year,2022
+41,year,2022
+41,amount,5 005 MDH
+41,amount,3 471 MDH
+41,amount,2022 848 MDH
+41,amount,"1590,15 MDH"
+42,year,2022
+42,year,2023
+42,year,2024
+42,year,2025
+42,year,2023
+42,year,2024
+42,amount,2 100 Mds
+43,year,2022
+43,year,2023
+43,year,2024
+43,year,2025
+43,year,2023
+43,year,2024
+43,year,2025
+45,year,2022
+45,year,2023
+45,year,2024
+45,year,2025
+45,year,2023
+45,year,2024
+46,year,2022
+46,year,2023
+46,year,2024
+46,year,2025
+46,year,2023
+46,year,2024
+46,year,2025
+46,year,2022
+46,year,2022
+46,amount,140 MDH
+46,amount,2022 140 MDH
+47,year,2022
+47,year,2023
+47,year,2024
+47,year,2025
+47,year,2023
+47,year,2024
+47,year,2025
+47,year,2026
+47,year,2027
+48,year,2022
+48,year,2023
+48,year,2024
+48,year,2025
+48,year,2023
+48,year,2024
+48,year,2025
+48,year,2026
+48,year,2027
+48,amount,40 MDH
+48,amount,40 MDH
+48,amount,40 MDH
+48,amount,1 500 MDH
+49,year,2022
+49,year,2023
+49,year,2024
+49,year,2025
+49,year,2023
+49,year,2024
+49,year,2025
+49,year,2026
+49,year,2027
+49,percentage,100%
+49,amount,12 MDH
+49,amount,12 MDH
+49,amount,11 MDH
+49,amount,57 MDH
+50,year,2022
+50,year,2023
+50,year,2024
+50,year,2025
+50,year,2026
+50,year,2027
+50,percentage,100%
+50,amount,8 MDH
+50,amount,8 MDH
+50,amount,8 MDH
+50,amount,40 MDH
+51,year,2022
+51,year,2023
+51,year,2024
+51,year,2025
+51,year,2023
+51,year,2024
+51,year,2025
+51,year,2026
+51,year,2027
+51,year,2022
+51,year,2022
+51,amount,4 146 MDH
+51,amount,13 MDH
+52,year,2022
+52,year,2023
+52,year,2024
+52,year,2025
+52,year,2023
+52,year,2022
+52,year,2022
+52,amount,20 MDH
+52,amount,10 MDH
+52,amount,10 MDH
+52,amount,"214,4 MDH"
+52,amount,"4,4 MDH"
+52,amount,"2,4 MDH"
+53,year,2022
+53,year,2024
+53,year,2025
+53,year,2026
+55,year,2022
+55,year,2000
+55,year,2023
+55,year,2024
+55,year,2025
+55,year,2023
+55,year,2024
+55,year,2025
+55,year,2026
+55,year,2027
+55,amount,500 MDH
+56,year,2022
+56,year,2023
+56,year,2024
+56,year,2025
+56,year,2026
+56,year,2023
+56,year,2024
+56,year,2025
+56,year,2026
+56,year,2027
+56,year,2022
+56,year,2022
+56,amount,6 MDH
+56,amount,2 MDH
+57,year,2022
+57,year,2023
+57,year,2024
+57,year,2025
+57,year,2023
+57,year,2024
+57,year,2025
+57,year,2026
+57,year,2027
+59,year,2022
+59,year,2023
+59,year,2024
+59,year,2025
+59,year,2023
+59,year,2024
+59,year,2025
+59,year,2026
+59,year,2027
+59,amount,"54,4 MDH"
+59,amount,"54,4 MDH"
+59,amount,"54,4 MDH"
+59,amount,3 148 MDH
+59,amount,272 MDH
+60,year,2022
+60,year,2023
+60,year,2024
+60,year,2025
+60,year,2023
+60,year,2024
+60,year,2025
+60,year,2026
+60,year,2027
+60,amount,257 MDH
+60,amount,222 MDH
+60,amount,189 MDH
+60,amount,15 MDH
+60,amount,15 MDH
+60,amount,15 MDH
+60,amount,3 668 MDH
+61,year,2022
+61,year,2000
+61,year,2023
+61,year,2024
+61,year,2025
+61,year,2023
+61,year,2024
+61,year,2025
+61,year,2026
+61,year,2027
+61,year,2022
+61,year,2022
+61,amount,140 MDH
+61,amount,140 MDH
+61,amount,140 MDH
+61,amount,1 699 MDH
+61,amount,199 MDH
+61,amount,26 MDH
+62,year,2022
+62,year,2023
+62,year,2024
+62,year,2025
+62,year,2023
+62,year,2024
+62,year,2025
+62,year,2026
+62,year,2027
+62,year,2022
+62,year,2022
+62,amount,20 MDH
+62,amount,20 MDH
+62,amount,20 MDH
+62,amount,454 MDH
+62,amount,132 MDH
+62,amount,38 MDH
+62,amount,4 289 MDH
+62,amount,500 Mdh
+63,year,2022
+63,year,2023
+63,year,2024
+63,year,2025
+63,year,2023
+63,year,2024
+63,year,2025
+63,year,2026
+63,year,2027
+63,amount,20 MDH
+63,amount,20 MDH
+63,amount,20 MDH
+63,amount,118 MDH
+64,year,2022
+64,year,2023
+64,year,2024
+64,year,2025
+64,year,2023
+64,year,2024
+64,year,2025
+64,year,2026
+64,year,2027
+64,amount,10 MDH
+64,amount,10 MDH
+64,amount,10 MDH
+65,year,2022
+65,year,2030
+65,year,2023
+65,year,2024
+65,year,2025
+65,amount,3 MDH
+65,amount,3 MDH
+65,amount,"1,5 MDH"
+65,amount,18 MDH
+65,amount,9 MDH
+66,year,2022
