@@ -1,0 +1,23 @@
+# Data & numerical
+pandas
+numpy
+
+# Extraction & scraping
+requests
+pypdf
+python-docx
+beautifulsoup4
+
+# Text preprocessing & NLP
+nltk
+spacy
+simplemma
+textblob
+matplotlib
+
+# Vectorization & embeddings
+scikit-learn
+gensim
+
+# Jupyter
+jupyter
